@@ -1,5 +1,5 @@
 import { useNavigate } from "react-router"
-import "../Styles/navbar.css"
+import "../Styles/navBar.css"
 
 
  const Navbar = () =>{
