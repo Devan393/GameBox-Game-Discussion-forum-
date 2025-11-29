@@ -1,0 +1,176 @@
+/* .Gamecard {
+    background: linear-gradient(145deg, #667eea 0%, #764ba2 100%);
+    border: none;
+    border-radius: 20px;
+    padding: 25px 20px;
+    text-align: center;
+    min-height: 180px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+    cursor: pointer;
+    position: relative;
+    overflow: hidden;
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.15);
+}
+
+.Gamecard::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: linear-gradient(145deg, rgba(255, 255, 255, 0.1), rgba(255, 255, 255, 0.05));
+    opacity: 0;
+    transition: opacity 0.3s ease;
+}
+
+.Gamecard:hover {
+    transform: translateY(-12px) scale(1.02);
+    box-shadow: 0 20px 40px rgba(0, 0, 0, 0.25);
+    background: linear-gradient(145deg, #f093fb 0%, #f5576c 100%);
+}
+
+.Gamecard:hover::before {
+    opacity: 1;
+}
+*/
+.Gamecard button {
+    background: none;
+    border: none;
+    cursor: pointer;
+    width: 100%;
+    height: 100%;
+    color: white;
+}
+/*
+.Gamecard h2 {
+    font-size: 1.4em;
+    font-weight: 700;
+    margin-bottom: 12px;
+    color: #ffffff;
+    text-shadow: 0 2px 8px rgba(0, 0, 0, 0.3);
+    letter-spacing: 0.5px;
+}
+
+.Gamecard h4 {
+    font-size: 0.9em;
+    font-weight: 400;
+    color: rgba(255, 255, 255, 0.9);
+    line-height: 1.4;
+    text-shadow: 0 1px 4px rgba(0, 0, 0, 0.2); 
+}*/
+
+/* Alternative cool styles - uncomment to use different themes */
+
+/* Dark Neon Theme */
+
+.Gamecard {
+    background: linear-gradient(145deg, #1d1dae, #161639);
+    border: 1px solid #4567c4;
+    border-radius: 16px;
+    padding: 25px 20px;
+    text-align: center;
+    min-height: 180px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    transition: all 0.3s ease;
+    cursor: pointer;
+    position: relative;
+    overflow: hidden;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.3);
+}
+
+.Gamecard:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 15px 30px rgba(200, 135, 253, 0.2);
+    border-color: #e07cff41;
+    background: linear-gradient(145deg, #cd76ff, #68acff);
+}
+
+.Gamecard h2 {
+    color: #c44dffe0;
+    font-size: 1.4em;
+    font-weight: 600;
+    margin-bottom: 12px;
+    text-shadow: 0 0 10px rgba(44, 22, 88, 0.923);
+}
+
+.Gamecard h4 {
+    color: #000000;
+    font-size: 0.9em;
+}
+
+.filterDropdown {
+  padding: 10px 14px;
+  border-radius: 8px;
+  border: 2px solid #4567c4;
+  background: linear-gradient(145deg, #1d1dae, #161639);
+  color: #c4d4fe;
+  font-size: 1rem;
+  font-weight: 500;
+  cursor: pointer;
+  outline: none;
+  transition: all 0.3s ease;
+  margin: 10px;
+}
+
+.filterDropdown:hover {
+  background: linear-gradient(145deg, #2b2bd1, #1a1a4d);
+  border-color: #6a8dff;
+}
+
+.filterDropdown:focus {
+  border-color: #391339;
+  box-shadow: 0 0 8px rgba(77, 43, 77, 0.6);
+}
+
+.filterDropdown option {
+  background: #161639;
+  color: #ffffff;
+  padding: 10px;
+}
+
+
+
+/* Glass Morphism Theme */
+/*
+.Gamecard {
+    background: rgba(255, 255, 255, 0.1);
+    backdrop-filter: blur(15px);
+    -webkit-backdrop-filter: blur(15px);
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    border-radius: 20px;
+    padding: 25px 20px;
+    text-align: center;
+    min-height: 180px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    transition: all 0.3s ease;
+    cursor: pointer;
+    box-shadow: 0 8px 32px rgba(31, 38, 135, 0.37);
+}
+
+.Gamecard:hover {
+    transform: translateY(-10px);
+    background: rgba(255, 255, 255, 0.15);
+    border-color: rgba(255, 255, 255, 0.3);
+    box-shadow: 0 15px 35px rgba(31, 38, 135, 0.5);
+}
+
+.Gamecard h2 {
+    color: #333;
+    font-size: 1.4em;
+    font-weight: 600;
+    margin-bottom: 12px;
+}
+
+.Gamecard h4 {
+    color: #666;
+    font-size: 0.9em;
+}
+*/
